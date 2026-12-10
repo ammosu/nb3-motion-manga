@@ -44,3 +44,12 @@ New separate image, not a layer: a close-up manga panel in the same style as the
 ```
 New separate image, not a layer: a wide cinematic close-up manga panel in the same style as the attached image in my FIRST message (same anime cel-shading, same sunset palette). Extreme close-up of the giant stone guardian lion's right eye and the curly stone mane around it, filling the frame horizontally: weathered grey stone with moss and fine cracks, the eye glowing bright cyan-blue with light leaking from the cracks, tiny reflection of a small yellow figure in the glowing eye. Compose all important content within the middle horizontal band (the top and bottom 25% will be cropped). No text, no speech bubbles, no panel border, no watermark.
 ```
+
+### 手（v2，採用）
+
+v1（`panels/mm_panel2_v1_wrong_hand.jpg`）畫錯手：手臂從畫面左邊水平伸出、從上方抓提把，跟主圖「右手垂在身側勾著提把」對不上。
+v2 開新對話，除了主圖之外再附一張從主圖裁出的手部放大圖（`panels/ref_hand_crop.png`），並寫清楚是哪隻手、手臂從哪裡進畫面：
+
+```
+Image 1 is the full scene; image 2 is a zoomed crop of the girl's hand from image 1. Draw a new close-up manga panel (same anime cel-shading, same sunset palette) of EXACTLY that hand and pose from image 2: it is the girl's RIGHT hand, hanging straight down at her side next to her thigh (the arm comes down from the TOP of the frame, not from the side), the yellow raincoat sleeve with its elastic cuff at the top, the hand relaxed downward with the fingers hooked through the thin cord / handle loop from which the red paper lantern hangs straight down below the hand. Same viewpoint as image 2 (seen from the front, slightly from her right side): the back of the hand faces the viewer and the thumb is on the side toward her body. The fingers are tense and trembling (small manga shake lines around the hand), the glowing lantern lights the fingers warm red, a bit of her blue shorts and leg is visible at the edge, blurred flood water with sunset reflections in the background. Landscape 16:9 framing with the hand and the top of the lantern centered. No text, no speech bubbles, no panel border, no watermark.
+```
